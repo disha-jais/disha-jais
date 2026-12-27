@@ -39,14 +39,25 @@ I like making messy things clear: raw data into insights, and everyday health ch
 - AI-powered applications
 - Voice-first interfaces and automation
 
-## 🧰 Tools I use
+## 🧰 Tech stack
 
-| | |
-|---|---|
-| **Languages** | Python · SQL · Swift |
-| **Data analysis** | pandas · NumPy · seaborn · Matplotlib · Altair · Jupyter |
-| **Building apps** | FastAPI · SwiftUI · Streamlit · SQLite (SQL queries) |
-| **Voice** | ElevenLabs speech and transcription · Apple speech on iPhone |
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+
+**Data analysis**<br>
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge) ![Altair](https://img.shields.io/badge/Altair-1F77B4?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Building apps**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Voice**<br>
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white) ![Apple Speech](https://img.shields.io/badge/Apple%20Speech-000000?style=for-the-badge&logo=apple&logoColor=white)
+
+## 📈 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=disha-jais&hide_border=true&theme=default" alt="Disha's GitHub streak" width="80%">
+</p>
 
 ## 📌 Right now
 
