@@ -53,12 +53,6 @@ I like making messy things clear: raw data into insights, and everyday health ch
 **Voice**<br>
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white) ![Apple Speech](https://img.shields.io/badge/Apple%20Speech-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=disha-jais&hide_border=true&theme=default" alt="Disha's GitHub streak" width="80%">
-</p>
-
 ## 📌 Right now
 
 Taking Saathi from a prototype toward real elders and families. Next milestones:
