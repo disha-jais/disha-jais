@@ -6,10 +6,12 @@
 
 ## 👩‍💻 About me
 
-I like making messy things clear: raw data into insights, and everyday health check-ins into a simple conversation.
+I'm someone who likes to get curious, dig deeper and figure out what's really going on. Whether it's spotting a pattern others might miss or exploring an idea just to see where it leads, I enjoy connecting the dots and making something useful out of what I find.
 
-- **Saathi** started with one thought: *Who checks on our elders when we can't?*
-- **CheckKro** came from a question I ask every time I open a CSV: *Can I trust this data?*
+That curiosity has led me to build:
+
+- **Saathi**: inspired by a simple question: *What if our elders had someone checking in on them, even when we couldn't?*
+- **CheckKro**: born from a question every analyst should ask: *Can I actually trust this data?*
 
 ## ⭐ Featured projects
 
@@ -59,11 +61,15 @@ I like making messy things clear: raw data into insights, and everyday health ch
 
 ## 📌 Right now
 
-Building Saathi toward real-world use. What I'm working on next:
+Working on two projects at the moment.
+
+**Saathi**: building it toward real-world use. Next up:
 
 - Testing with real elders and families
 - Integrating real phone-call functionality
 - Hosting it so anyone can try it
+
+**CheckKro**: improving it and making it more useful.
 
 ## 📬 Let's connect
 
