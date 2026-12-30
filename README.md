@@ -2,8 +2,6 @@
 
 **I turn data into decisions, and ideas into products people can actually use.**
 
-📊 **Python and SQL for analysis, FastAPI and SwiftUI for apps.**
-
 ## 👩‍💻 About me
 
 I'm someone who likes to get curious, dig deeper and figure out what's really going on. Whether it's spotting a pattern others might miss or exploring an idea just to see where it leads, I enjoy connecting the dots and making something useful out of what I find.
