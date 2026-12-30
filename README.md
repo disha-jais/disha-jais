@@ -2,21 +2,21 @@
 
 **I turn data into decisions, and ideas into products people can actually use.**
 
-🏁 **Solo builder, hackathon finalist.** I reached the finale of **Scaler × Wispr · India Runs on Voice** with Saathi, built solo from idea to a working iPhone app.
+📊 **Python and SQL for analysis, FastAPI and SwiftUI for apps.**
 
 ## 👩‍💻 About me
 
 I like making messy things clear: raw data into insights, and everyday health check-ins into a simple conversation.
 
-- **Saathi** started with one thought: *who checks on our elders when we can't?*
-- **CheckKro** came from a question I ask every time I open a CSV: *can I trust this data?*
+- **Saathi** started with one thought: *Who checks on our elders when we can't?*
+- **CheckKro** came from a question I ask every time I open a CSV: *Can I trust this data?*
 
 ## ⭐ Featured projects
 
 | | Project | What it does | Outcome |
 |---|---|---|---|
-| 🎙️ | **[Saathi](https://github.com/disha-jais/Saathi)** | A daily voice check-in for elders in Hindi, Hinglish and English. Families get alerts, health trends and a shareable health report. | Hackathon finalist · 245 tests · working iPhone app |
-| 🛡️ | **[CheckKro](https://github.com/disha-jais/CheckKro)** | Upload a CSV and get a trust score, a plain-English verdict and how each data issue changes your numbers. | **[Live demo](https://checkkro.streamlit.app/)** · 22 data-quality checks · detected all 51 planted data issues |
+| 🎙️ | **[Saathi](https://github.com/disha-jais/Saathi)** | A daily voice check-in for elders in Hindi, Hinglish and English. Families get alerts, health trends and a shareable health report. | Built solo · 245 tests · Working iPhone app · Reached the finale of *India Runs on Voice* |
+| 🛡️ | **[CheckKro](https://github.com/disha-jais/CheckKro)** | Upload a CSV and get a trust score, a plain-English verdict and how each data issue changes your numbers. | **[Live demo](https://checkkro.streamlit.app/)** · 22 data-quality checks · Detected all 51 planted data issues |
 
 <table>
 <tr>
@@ -29,8 +29,8 @@ I like making messy things clear: raw data into insights, and everyday health ch
 
 | Project | What it shows |
 |---|---|
-| 🛒 **[online-grocery-analysis](https://github.com/disha-jais/online-grocery-analysis)** | Compared Blinkit, JioMart and Swiggy Instamart across 100,000 orders on delivery, refunds and ratings. The platforms performed almost identically, and refunds were equally common with or without a delay. |
-| 🎧 **[KKBox-Users-Analysis](https://github.com/disha-jais/KKBox-Users-Analysis)** | Churn across 970,960 music subscribers. Users aged 18 and under leave the most, and one sign-up method loses 23% of its users. |
+| 🛒 **[Online Grocery Analysis](https://github.com/disha-jais/online-grocery-analysis)** | Compared Blinkit, JioMart and Swiggy Instamart across 100,000 orders on delivery, refunds and ratings. The platforms performed almost identically, and refunds were equally common with or without a delay. |
+| 🎧 **[KKBox Users Analysis](https://github.com/disha-jais/KKBox-Users-Analysis)** | Churn across 970,960 music subscribers. Users aged 18 and under leave the most, and one sign-up method loses 23% of its users. |
 
 ## 🎯 Areas of interest
 
@@ -41,25 +41,29 @@ I like making messy things clear: raw data into insights, and everyday health ch
 
 ## 🧰 Tech stack
 
-**Languages**<br>
+**Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
-**Data analysis**<br>
+**Data analysis**
+
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge) ![Altair](https://img.shields.io/badge/Altair-1F77B4?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Building apps**<br>
+**Building apps**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Voice**<br>
+**Voice**
+
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white) ![Apple Speech](https://img.shields.io/badge/Apple%20Speech-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 ## 📌 Right now
 
-Taking Saathi from a prototype toward real elders and families. Next milestones:
+Building Saathi toward real-world use. What I'm working on next:
 
-1. Test with real elders and families
-2. Real phone calls
-3. Hosting
+- Testing with real elders and families
+- Integrating real phone-call functionality
+- Hosting it so anyone can try it
 
 ## 📬 Let's connect
 
